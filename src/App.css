@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme{
+  --color-primary: #4DA8DA;
+  --color-secondary: #BDE0FE;
+  --color-charcoal: #2C2C2C;
+  --color-white: #FFFFFF;
+  --color-gray: #A0AEC0;
+  --color-backdrop: #00000085;
+  /* --color-theme:#F2EAE0; */
+}
+
+body{
+  /* @apply bg-theme */
+}
+
+.header{
+  @apply flex justify-between shadow-2xl shadow-secondary bg-primary text-white py-4
+}
+
+.logo{
+  /* width: 100px;*/
+  height: 70px;
+}
+
+.navigation{
+  @apply flex-2 flex justify-around items-center
+}
+
+.navlink {
+  @apply font-semibold
+}
+
+.banner-head{
+  @apply text-white absolute text-shadow-lg text-center w-full font-bold text-xl top-7 md:text-4xl md:top-20
+}
+
+.heading{
+  @apply md:text-3xl text-2xl mt-10 mb-3 font-semibold text-shadow-2xs text-center py-2.5
+}

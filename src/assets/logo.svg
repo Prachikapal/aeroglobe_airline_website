@@ -1,0 +1,32 @@
+<svg width="320" height="120" viewBox="0 0 320 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradient for globe -->
+    <linearGradient id="globeGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4DA8DA"/>
+      <stop offset="100%" stop-color="#BDE0FE"/>
+    </linearGradient>
+
+    <!-- Gradient for text -->
+    <linearGradient id="textGradient" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2C2C2C"/>
+      <stop offset="100%" stop-color="#4DA8DA"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Globe -->
+  <circle cx="60" cy="60" r="32" fill="url(#globeGradient)" />
+
+  <!-- Flight path arc -->
+  <path d="M30 65 Q60 10 95 55" stroke="#FFFFFF" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+  <!-- Airplane icon -->
+  <path d="M92 50 L105 55 L92 60 L95 55 Z" fill="#FFFFFF"/>
+
+  <!-- Subtle orbit line -->
+  <ellipse cx="60" cy="60" rx="40" ry="16" stroke="#A0AEC0" stroke-width="1.5" fill="none" opacity="0.6"/>
+
+  <!-- Brand Text -->
+  <text x="120" y="70" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="600" fill="url(#textGradient)">
+    AeroGlobe
+  </text>
+</svg>
