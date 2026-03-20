@@ -10,6 +10,10 @@
   /* --color-theme:#F2EAE0; */
 }
 
+*{
+  box-sizing: border-box;
+}
+
 body{
   /* @apply bg-theme */
 }
@@ -37,4 +41,8 @@ body{
 
 .heading{
   @apply md:text-3xl text-2xl mt-10 mb-3 font-semibold text-shadow-2xs text-center py-2.5
+}
+
+.input-container{
+  @apply relative border-gray border rounded-sm py-2 px-1 outline-gray inline-block
 }

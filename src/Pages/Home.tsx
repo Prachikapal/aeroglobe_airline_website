@@ -20,7 +20,7 @@ const Home = () => {
           imgSrc="src\assets\home_bg.avif"
           text="where will you fly next?"
         />
-        <main className="md:px-5 px-1 bg-linear-45 from-secondary to-transparent">
+        <main className="md:px-5 px-1 bg-linear-45 from-secondary to-transparent mt-80 md:mt-1">
           <h1 className="heading">
             Featured Destinations
           </h1>
@@ -29,7 +29,7 @@ const Home = () => {
               return (
                 <div
                   key={destination.id}
-                  className="relative card overflow-hidden"
+                  className="relative overflow-hidden"
                 >
                   <img
                     src={destination.imageURL}
