@@ -1,0 +1,5282 @@
+{
+  "flights": {
+    "pagination": {
+      "limit": 100,
+      "offset": 0,
+      "count": 100,
+      "total": 410972
+    },
+    "data": [
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Beijing Capital International",
+          "timezone": "Asia/Shanghai",
+          "iata": "PEK",
+          "icao": "ZBAA",
+          "terminal": "2",
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-21T00:05:00+00:00",
+          "estimated": "2026-03-21T00:05:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Beijing",
+          "country": "China"
+        },
+        "arrival": {
+          "airport": "Charles De Gaulle",
+          "timezone": "Europe/Paris",
+          "iata": "CDG",
+          "icao": "LFPG",
+          "terminal": "2E",
+          "gate": null,
+          "baggage": "31",
+          "scheduled": "2026-03-22T06:00:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Paris",
+          "country": "France"
+        },
+        "airline": {
+          "name": "Air France",
+          "iata": "AF",
+          "icao": "AFR"
+        },
+        "flight": {
+          "number": "381",
+          "iata": "AF381",
+          "icao": "AFR381",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Shuangliu",
+          "timezone": "Asia/Shanghai",
+          "iata": "CTU",
+          "icao": "ZUUU",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-23T00:05:00+00:00",
+          "estimated": "2026-03-23T00:05:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Chengdu",
+          "country": "China"
+        },
+        "arrival": {
+          "airport": null,
+          "timezone": null,
+          "iata": "EHU",
+          "icao": "ZHEC",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-24T01:45:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "airline": {
+          "name": "SF Airlines",
+          "iata": "O3",
+          "icao": "CSS"
+        },
+        "flight": {
+          "number": "7403",
+          "iata": "O37403",
+          "icao": "CSS7403",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Shuangliu",
+          "timezone": "Asia/Shanghai",
+          "iata": "CTU",
+          "icao": "ZUUU",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-25T00:05:00+00:00",
+          "estimated": "2026-03-25T00:05:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Chengdu",
+          "country": "China"
+        },
+        "arrival": {
+          "airport": "Shenzhen",
+          "timezone": "Asia/Shanghai",
+          "iata": "SZX",
+          "icao": "ZGSZ",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-26T02:25:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Shenzhen",
+          "country": "China"
+        },
+        "airline": {
+          "name": "SF Airlines",
+          "iata": "O3",
+          "icao": "CSS"
+        },
+        "flight": {
+          "number": "7409",
+          "iata": "O37409",
+          "icao": "CSS7409",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Yantai",
+          "timezone": "Asia/Shanghai",
+          "iata": "YNT",
+          "icao": "ZSYT",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:05:00+00:00",
+          "estimated": "2026-03-04T00:05:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Yantai",
+          "country": "China"
+        },
+        "arrival": {
+          "airport": "Kansai International",
+          "timezone": "Asia/Tokyo",
+          "iata": "KIX",
+          "icao": "RJBB",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T03:00:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Osaka",
+          "country": "Japan"
+        },
+        "airline": {
+          "name": "Central Airlines",
+          "iata": "I9",
+          "icao": "HLF"
+        },
+        "flight": {
+          "number": "8871",
+          "iata": "I98871",
+          "icao": "HLF8871",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Faleolo",
+          "timezone": "Pacific/Apia",
+          "iata": "APW",
+          "icao": "NSFA",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T05:00:00+00:00",
+          "estimated": "2026-03-04T05:00:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Apia",
+          "country": "Samoa"
+        },
+        "arrival": {
+          "airport": "Nadi International",
+          "timezone": "Pacific/Fiji",
+          "iata": "NAN",
+          "icao": "NFFN",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T06:00:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Nadi",
+          "country": "Fiji"
+        },
+        "airline": {
+          "name": "Fiji Airways",
+          "iata": "FJ",
+          "icao": "FJI"
+        },
+        "flight": {
+          "number": "252",
+          "iata": "FJ252",
+          "icao": "FJI252",
+          "codeshared": null
+        },
+        "aircraft": {
+          "registration": null,
+          "iata": null,
+          "icao": null,
+          "icao24": "C88099"
+        },
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Yiwu",
+          "timezone": "Asia/Shanghai",
+          "iata": "YIW",
+          "icao": "ZSYW",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:05:00+00:00",
+          "estimated": "2026-03-04T00:05:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Diosdado Macapagal International (Clark International)",
+          "timezone": "Asia/Manila",
+          "iata": "CRK",
+          "icao": "RPLC",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T02:55:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "airline": {
+          "name": "China Postal Airlines",
+          "iata": "CF",
+          "icao": "CYZ"
+        },
+        "flight": {
+          "number": "287",
+          "iata": "CF287",
+          "icao": "CYZ287",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Guangzhou Baiyun International",
+          "timezone": "Asia/Shanghai",
+          "iata": "CAN",
+          "icao": "ZGGG",
+          "terminal": "3",
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:05:00+00:00",
+          "estimated": "2026-03-04T00:05:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Suvarnabhumi International",
+          "timezone": "Asia/Bangkok",
+          "iata": "BKK",
+          "icao": "VTBS",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T02:05:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Bangkok",
+          "country": "Thailand"
+        },
+        "airline": {
+          "name": "China Eastern Airlines",
+          "iata": "MU",
+          "icao": "CES"
+        },
+        "flight": {
+          "number": "2077",
+          "iata": "MU2077",
+          "icao": "CES2077",
+          "codeshared": null
+        },
+        "aircraft": {
+          "registration": null,
+          "iata": null,
+          "icao": null,
+          "icao24": "7814DA"
+        },
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Singapore Changi",
+          "timezone": "Asia/Singapore",
+          "iata": "SIN",
+          "icao": "WSSS",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:05:00+00:00",
+          "estimated": "2026-03-04T00:05:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Singapore",
+          "country": "Singapore"
+        },
+        "arrival": {
+          "airport": "Haikou",
+          "timezone": "Asia/Shanghai",
+          "iata": "HAK",
+          "icao": "ZJHK",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T03:05:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "airline": {
+          "name": "SF Airlines",
+          "iata": "O3",
+          "icao": "CSS"
+        },
+        "flight": {
+          "number": "398",
+          "iata": "O3398",
+          "icao": "CSS398",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Singapore Changi",
+          "timezone": "Asia/Singapore",
+          "iata": "SIN",
+          "icao": "WSSS",
+          "terminal": "2",
+          "gate": "5",
+          "delay": null,
+          "scheduled": "2026-03-04T00:05:00+00:00",
+          "estimated": "2026-03-04T00:05:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Singapore",
+          "country": "Singapore"
+        },
+        "arrival": {
+          "airport": "Zurich",
+          "timezone": "Europe/Zurich",
+          "iata": "ZRH",
+          "icao": "LSZH",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T06:15:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "airline": {
+          "name": "SWISS",
+          "iata": "LX",
+          "icao": "SWR"
+        },
+        "flight": {
+          "number": "177",
+          "iata": "LX177",
+          "icao": "SWR177",
+          "codeshared": null
+        },
+        "aircraft": {
+          "registration": null,
+          "iata": null,
+          "icao": null,
+          "icao24": "4B1919"
+        },
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Haneda Airport",
+          "timezone": "Asia/Tokyo",
+          "iata": "HND",
+          "icao": "RJTT",
+          "terminal": "3",
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T01:00:00+00:00",
+          "estimated": "2026-03-04T01:00:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Tokyo",
+          "country": "Japan"
+        },
+        "arrival": {
+          "airport": "Heathrow",
+          "timezone": "Europe/London",
+          "iata": "LHR",
+          "icao": "EGLL",
+          "terminal": "3",
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T06:25:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "London",
+          "country": "UK"
+        },
+        "airline": {
+          "name": "Japan Airlines",
+          "iata": "JL",
+          "icao": "JTL"
+        },
+        "flight": {
+          "number": "41",
+          "iata": "JL41",
+          "icao": "JTL41",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Haneda Airport",
+          "timezone": "Asia/Tokyo",
+          "iata": "HND",
+          "icao": "RJTT",
+          "terminal": "2",
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:50:00+00:00",
+          "estimated": "2026-03-04T00:50:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Tokyo",
+          "country": "Japan"
+        },
+        "arrival": {
+          "airport": "Los Angeles International",
+          "timezone": "America/Los_Angeles",
+          "iata": "LAX",
+          "icao": "KLAX",
+          "terminal": "B",
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-03T17:50:00+00:00",
+          "delay": 10,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Los Angeles",
+          "country": "USA"
+        },
+        "airline": {
+          "name": "ANA",
+          "iata": "NH",
+          "icao": "ANA"
+        },
+        "flight": {
+          "number": "106",
+          "iata": "NH106",
+          "icao": "ANA106",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Haneda Airport",
+          "timezone": "Asia/Tokyo",
+          "iata": "HND",
+          "icao": "RJTT",
+          "terminal": "2",
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:25:00+00:00",
+          "estimated": "2026-03-04T00:25:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Tokyo",
+          "country": "Japan"
+        },
+        "arrival": {
+          "airport": "Singapore Changi",
+          "timezone": "Asia/Singapore",
+          "iata": "SIN",
+          "icao": "WSSS",
+          "terminal": "2",
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T06:55:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Singapore",
+          "country": "Singapore"
+        },
+        "airline": {
+          "name": "ANA",
+          "iata": "NH",
+          "icao": "ANA"
+        },
+        "flight": {
+          "number": "843",
+          "iata": "NH843",
+          "icao": "ANA843",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Haneda Airport",
+          "timezone": "Asia/Tokyo",
+          "iata": "HND",
+          "icao": "RJTT",
+          "terminal": "3",
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:20:00+00:00",
+          "estimated": "2026-03-04T00:20:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Tokyo",
+          "country": "Japan"
+        },
+        "arrival": {
+          "airport": "Suvarnabhumi International",
+          "timezone": "Asia/Bangkok",
+          "iata": "BKK",
+          "icao": "VTBS",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T05:25:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Bangkok",
+          "country": "Thailand"
+        },
+        "airline": {
+          "name": "Thai Airways International",
+          "iata": "TG",
+          "icao": "THA"
+        },
+        "flight": {
+          "number": "661",
+          "iata": "TG661",
+          "icao": "THA661",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Haneda Airport",
+          "timezone": "Asia/Tokyo",
+          "iata": "HND",
+          "icao": "RJTT",
+          "terminal": "3",
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:10:00+00:00",
+          "estimated": "2026-03-04T00:10:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Tokyo",
+          "country": "Japan"
+        },
+        "arrival": {
+          "airport": "Suvarnabhumi International",
+          "timezone": "Asia/Bangkok",
+          "iata": "BKK",
+          "icao": "VTBS",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T05:05:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Bangkok",
+          "country": "Thailand"
+        },
+        "airline": {
+          "name": "Japan Airlines",
+          "iata": "JL",
+          "icao": "JTL"
+        },
+        "flight": {
+          "number": "33",
+          "iata": "JL33",
+          "icao": "JTL33",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Ninoy Aquino International",
+          "timezone": "Asia/Manila",
+          "iata": "MNL",
+          "icao": "RPLL",
+          "terminal": "3",
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:05:00+00:00",
+          "estimated": "2026-03-04T00:05:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Singapore Changi",
+          "timezone": "Asia/Singapore",
+          "iata": "SIN",
+          "icao": "WSSS",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T03:45:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Singapore",
+          "country": "Singapore"
+        },
+        "airline": {
+          "name": "Singapore Airlines",
+          "iata": "SQ",
+          "icao": "SIA"
+        },
+        "flight": {
+          "number": "911",
+          "iata": "SQ911",
+          "icao": "SIA911",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Ninoy Aquino International",
+          "timezone": "Asia/Manila",
+          "iata": "MNL",
+          "icao": "RPLL",
+          "terminal": "3",
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:00:00+00:00",
+          "estimated": "2026-03-04T00:00:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Mactan-Cebu International",
+          "timezone": "Asia/Manila",
+          "iata": "CEB",
+          "icao": "RPVM",
+          "terminal": "1",
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T01:30:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "airline": {
+          "name": "Cebu Pacific Air",
+          "iata": "5J",
+          "icao": "CEB"
+        },
+        "flight": {
+          "number": "553",
+          "iata": "5J553",
+          "icao": "CEB553",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Taiwan Taoyuan International (Chiang Kai Shek International)",
+          "timezone": "Asia/Taipei",
+          "iata": "TPE",
+          "icao": "RCTP",
+          "terminal": "2",
+          "gate": "9",
+          "delay": null,
+          "scheduled": "2026-03-04T00:05:00+00:00",
+          "estimated": "2026-03-04T00:05:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "San Francisco International",
+          "timezone": "America/Los_Angeles",
+          "iata": "SFO",
+          "icao": "KSFO",
+          "terminal": "I",
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-03T19:00:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "San Francisco",
+          "country": "USA"
+        },
+        "airline": {
+          "name": "STARLUX",
+          "iata": "JX",
+          "icao": "SJX"
+        },
+        "flight": {
+          "number": "12",
+          "iata": "JX12",
+          "icao": "SJX12",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Brisbane International",
+          "timezone": "Australia/Brisbane",
+          "iata": "BNE",
+          "icao": "YBBN",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T02:00:00+00:00",
+          "estimated": "2026-03-04T02:00:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Mackay",
+          "timezone": "Australia/Brisbane",
+          "iata": "MKY",
+          "icao": "YBMK",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T04:00:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "airline": {
+          "name": "Qantas",
+          "iata": "QF",
+          "icao": "QFA"
+        },
+        "flight": {
+          "number": "7496",
+          "iata": "QF7496",
+          "icao": "QFA7496",
+          "codeshared": null
+        },
+        "aircraft": {
+          "registration": null,
+          "iata": null,
+          "icao": null,
+          "icao24": "7C0184"
+        },
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Brisbane International",
+          "timezone": "Australia/Brisbane",
+          "iata": "BNE",
+          "icao": "YBBN",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T02:00:00+00:00",
+          "estimated": "2026-03-04T02:00:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Rockhampton",
+          "timezone": "Australia/Brisbane",
+          "iata": "ROK",
+          "icao": "YBRK",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T03:30:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "airline": {
+          "name": "Qantas",
+          "iata": "QF",
+          "icao": "QFA"
+        },
+        "flight": {
+          "number": "7494",
+          "iata": "QF7494",
+          "icao": "QFA7494",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Brisbane International",
+          "timezone": "Australia/Brisbane",
+          "iata": "BNE",
+          "icao": "YBBN",
+          "terminal": "I",
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T01:55:00+00:00",
+          "estimated": "2026-03-04T01:55:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Dubai",
+          "timezone": "Asia/Dubai",
+          "iata": "DXB",
+          "icao": "OMDB",
+          "terminal": "3",
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T10:30:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Dubai",
+          "country": "UAE"
+        },
+        "airline": {
+          "name": "Emirates",
+          "iata": "EK",
+          "icao": "UAE"
+        },
+        "flight": {
+          "number": "431",
+          "iata": "EK431",
+          "icao": "UAE431",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Brisbane International",
+          "timezone": "Australia/Brisbane",
+          "iata": "BNE",
+          "icao": "YBBN",
+          "terminal": "I",
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T01:55:00+00:00",
+          "estimated": "2026-03-04T01:55:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Dubai",
+          "timezone": "Asia/Dubai",
+          "iata": "DXB",
+          "icao": "OMDB",
+          "terminal": "3",
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T10:30:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Dubai",
+          "country": "UAE"
+        },
+        "airline": {
+          "name": "Condor",
+          "iata": "DE",
+          "icao": "CFG"
+        },
+        "flight": {
+          "number": "5979",
+          "iata": "DE5979",
+          "icao": "CFG5979",
+          "codeshared": {
+            "airline_name": "emirates",
+            "airline_iata": "ek",
+            "airline_icao": "uae",
+            "flight_number": "431",
+            "flight_iata": "ek431",
+            "flight_icao": "uae431"
+          }
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Brisbane International",
+          "timezone": "Australia/Brisbane",
+          "iata": "BNE",
+          "icao": "YBBN",
+          "terminal": "I",
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T01:55:00+00:00",
+          "estimated": "2026-03-04T01:55:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Dubai",
+          "timezone": "Asia/Dubai",
+          "iata": "DXB",
+          "icao": "OMDB",
+          "terminal": "3",
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T10:30:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Dubai",
+          "country": "UAE"
+        },
+        "airline": {
+          "name": "Alitalia",
+          "iata": "AZ",
+          "icao": "AZA"
+        },
+        "flight": {
+          "number": "5623",
+          "iata": "AZ5623",
+          "icao": "AZA5623",
+          "codeshared": {
+            "airline_name": "emirates",
+            "airline_iata": "ek",
+            "airline_icao": "uae",
+            "flight_number": "431",
+            "flight_iata": "ek431",
+            "flight_icao": "uae431"
+          }
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Brisbane International",
+          "timezone": "Australia/Brisbane",
+          "iata": "BNE",
+          "icao": "YBBN",
+          "terminal": "I",
+          "gate": "80",
+          "delay": null,
+          "scheduled": "2026-03-04T00:30:00+00:00",
+          "estimated": "2026-03-04T00:30:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Hong Kong International",
+          "timezone": "Asia/Hong_Kong",
+          "iata": "HKG",
+          "icao": "VHHH",
+          "terminal": "1",
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T07:05:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Hong Kong",
+          "country": "China"
+        },
+        "airline": {
+          "name": "SWISS",
+          "iata": "LX",
+          "icao": "SWR"
+        },
+        "flight": {
+          "number": "9518",
+          "iata": "LX9518",
+          "icao": "SWR9518",
+          "codeshared": {
+            "airline_name": "cathay pacific",
+            "airline_iata": "cx",
+            "airline_icao": "cpa",
+            "flight_number": "156",
+            "flight_iata": "cx156",
+            "flight_icao": "cpa156"
+          }
+        },
+        "aircraft": {
+          "registration": null,
+          "iata": null,
+          "icao": null,
+          "icao24": "789201"
+        },
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Brisbane International",
+          "timezone": "Australia/Brisbane",
+          "iata": "BNE",
+          "icao": "YBBN",
+          "terminal": "I",
+          "gate": "80",
+          "delay": null,
+          "scheduled": "2026-03-04T00:30:00+00:00",
+          "estimated": "2026-03-04T00:30:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Hong Kong International",
+          "timezone": "Asia/Hong_Kong",
+          "iata": "HKG",
+          "icao": "VHHH",
+          "terminal": "1",
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T07:05:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Hong Kong",
+          "country": "China"
+        },
+        "airline": {
+          "name": "Lufthansa",
+          "iata": "LH",
+          "icao": "DLH"
+        },
+        "flight": {
+          "number": "7008",
+          "iata": "LH7008",
+          "icao": "DLH7008",
+          "codeshared": {
+            "airline_name": "cathay pacific",
+            "airline_iata": "cx",
+            "airline_icao": "cpa",
+            "flight_number": "156",
+            "flight_iata": "cx156",
+            "flight_icao": "cpa156"
+          }
+        },
+        "aircraft": {
+          "registration": null,
+          "iata": null,
+          "icao": null,
+          "icao24": "789201"
+        },
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Brisbane International",
+          "timezone": "Australia/Brisbane",
+          "iata": "BNE",
+          "icao": "YBBN",
+          "terminal": "I",
+          "gate": "80",
+          "delay": null,
+          "scheduled": "2026-03-04T00:30:00+00:00",
+          "estimated": "2026-03-04T00:30:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Hong Kong International",
+          "timezone": "Asia/Hong_Kong",
+          "iata": "HKG",
+          "icao": "VHHH",
+          "terminal": "1",
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T07:05:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Hong Kong",
+          "country": "China"
+        },
+        "airline": {
+          "name": "Miat - Mongolian Airlines",
+          "iata": "OM",
+          "icao": "MGL"
+        },
+        "flight": {
+          "number": "5632",
+          "iata": "OM5632",
+          "icao": "MGL5632",
+          "codeshared": {
+            "airline_name": "cathay pacific",
+            "airline_iata": "cx",
+            "airline_icao": "cpa",
+            "flight_number": "156",
+            "flight_iata": "cx156",
+            "flight_icao": "cpa156"
+          }
+        },
+        "aircraft": {
+          "registration": null,
+          "iata": null,
+          "icao": null,
+          "icao24": "789201"
+        },
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Brisbane International",
+          "timezone": "Australia/Brisbane",
+          "iata": "BNE",
+          "icao": "YBBN",
+          "terminal": "I",
+          "gate": "80",
+          "delay": null,
+          "scheduled": "2026-03-04T00:30:00+00:00",
+          "estimated": "2026-03-04T00:30:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Hong Kong International",
+          "timezone": "Asia/Hong_Kong",
+          "iata": "HKG",
+          "icao": "VHHH",
+          "terminal": "1",
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T07:05:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Hong Kong",
+          "country": "China"
+        },
+        "airline": {
+          "name": "Japan Airlines",
+          "iata": "JL",
+          "icao": "JTL"
+        },
+        "flight": {
+          "number": "7906",
+          "iata": "JL7906",
+          "icao": "JTL7906",
+          "codeshared": {
+            "airline_name": "cathay pacific",
+            "airline_iata": "cx",
+            "airline_icao": "cpa",
+            "flight_number": "156",
+            "flight_iata": "cx156",
+            "flight_icao": "cpa156"
+          }
+        },
+        "aircraft": {
+          "registration": null,
+          "iata": null,
+          "icao": null,
+          "icao24": "789201"
+        },
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Brisbane International",
+          "timezone": "Australia/Brisbane",
+          "iata": "BNE",
+          "icao": "YBBN",
+          "terminal": "I",
+          "gate": "80",
+          "delay": null,
+          "scheduled": "2026-03-04T00:30:00+00:00",
+          "estimated": "2026-03-04T00:30:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Hong Kong International",
+          "timezone": "Asia/Hong_Kong",
+          "iata": "HKG",
+          "icao": "VHHH",
+          "terminal": "1",
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T07:05:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Hong Kong",
+          "country": "China"
+        },
+        "airline": {
+          "name": "British Airways",
+          "iata": "BA",
+          "icao": "BAW"
+        },
+        "flight": {
+          "number": "4146",
+          "iata": "BA4146",
+          "icao": "BAW4146",
+          "codeshared": {
+            "airline_name": "cathay pacific",
+            "airline_iata": "cx",
+            "airline_icao": "cpa",
+            "flight_number": "156",
+            "flight_iata": "cx156",
+            "flight_icao": "cpa156"
+          }
+        },
+        "aircraft": {
+          "registration": null,
+          "iata": null,
+          "icao": null,
+          "icao24": "789201"
+        },
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Brisbane International",
+          "timezone": "Australia/Brisbane",
+          "iata": "BNE",
+          "icao": "YBBN",
+          "terminal": "I",
+          "gate": "80",
+          "delay": null,
+          "scheduled": "2026-03-04T00:30:00+00:00",
+          "estimated": "2026-03-04T00:30:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Hong Kong International",
+          "timezone": "Asia/Hong_Kong",
+          "iata": "HKG",
+          "icao": "VHHH",
+          "terminal": "1",
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T07:05:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Hong Kong",
+          "country": "China"
+        },
+        "airline": {
+          "name": "Finnair",
+          "iata": "AY",
+          "icao": "FIN"
+        },
+        "flight": {
+          "number": "5850",
+          "iata": "AY5850",
+          "icao": "FIN5850",
+          "codeshared": {
+            "airline_name": "cathay pacific",
+            "airline_iata": "cx",
+            "airline_icao": "cpa",
+            "flight_number": "156",
+            "flight_iata": "cx156",
+            "flight_icao": "cpa156"
+          }
+        },
+        "aircraft": {
+          "registration": null,
+          "iata": null,
+          "icao": null,
+          "icao24": "789201"
+        },
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Novyy",
+          "timezone": "Asia/Vladivostok",
+          "iata": "KHV",
+          "icao": "UHHH",
+          "terminal": "A",
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T01:30:00+00:00",
+          "estimated": "2026-03-04T01:30:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Fenghuang International (Phoenix International)",
+          "timezone": "Asia/Shanghai",
+          "iata": "SYX",
+          "icao": "ZJSY",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T06:20:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "airline": {
+          "name": "Aeroflot",
+          "iata": "SU",
+          "icao": "AFL"
+        },
+        "flight": {
+          "number": "850",
+          "iata": "SU850",
+          "icao": "AFL850",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Macau International",
+          "timezone": "Asia/Macau",
+          "iata": "MFM",
+          "icao": "VMMC",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:00:00+00:00",
+          "estimated": "2026-03-04T00:00:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Netaji Subhas Chandra",
+          "timezone": "Asia/Kolkata",
+          "iata": "CCU",
+          "icao": "VECC",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T01:45:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Kolkata",
+          "country": "India"
+        },
+        "airline": {
+          "name": "Qatar Airways",
+          "iata": "QR",
+          "icao": "QTR"
+        },
+        "flight": {
+          "number": "8910",
+          "iata": "QR8910",
+          "icao": "QTR8910",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Kota-Kinabalu International Airport",
+          "timezone": "Asia/Kuching",
+          "iata": "BKI",
+          "icao": "WBKK",
+          "terminal": "1",
+          "gate": "B",
+          "delay": null,
+          "scheduled": "2026-03-04T00:05:00+00:00",
+          "estimated": "2026-03-04T00:05:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Seoul (Incheon)",
+          "timezone": "Asia/Seoul",
+          "iata": "ICN",
+          "icao": "RKSI",
+          "terminal": "1",
+          "gate": "9",
+          "baggage": null,
+          "scheduled": "2026-03-04T06:15:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        "airline": {
+          "name": "T'Way Air",
+          "iata": "TW",
+          "icao": "TWB"
+        },
+        "flight": {
+          "number": "154",
+          "iata": "TW154",
+          "icao": "TWB154",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Kota-Kinabalu International Airport",
+          "timezone": "Asia/Kuching",
+          "iata": "BKI",
+          "icao": "WBKK",
+          "terminal": "1",
+          "gate": "B",
+          "delay": null,
+          "scheduled": "2026-03-04T00:05:00+00:00",
+          "estimated": "2026-03-04T00:05:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Seoul (Incheon)",
+          "timezone": "Asia/Seoul",
+          "iata": "ICN",
+          "icao": "RKSI",
+          "terminal": "1",
+          "gate": "9",
+          "baggage": null,
+          "scheduled": "2026-03-04T06:15:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        "airline": {
+          "name": null,
+          "iata": "H1",
+          "icao": "H1"
+        },
+        "flight": {
+          "number": "5999",
+          "iata": "H15999",
+          "icao": "H15999",
+          "codeshared": {
+            "airline_name": "t'way air",
+            "airline_iata": "tw",
+            "airline_icao": "twb",
+            "flight_number": "154",
+            "flight_iata": "tw154",
+            "flight_icao": "twb154"
+          }
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Xianyang",
+          "timezone": "Asia/Shanghai",
+          "iata": "XIY",
+          "icao": "ZLXY",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:05:00+00:00",
+          "estimated": "2026-03-04T00:05:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Nanjing Lukou International Airport",
+          "timezone": "Asia/Shanghai",
+          "iata": "NKG",
+          "icao": "ZSNJ",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T02:00:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "airline": {
+          "name": "China Postal Airlines",
+          "iata": "CF",
+          "icao": "CYZ"
+        },
+        "flight": {
+          "number": "9033",
+          "iata": "CF9033",
+          "icao": "CYZ9033",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Wuxi",
+          "timezone": "Asia/Shanghai",
+          "iata": "WUX",
+          "icao": "ZSWX",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:05:00+00:00",
+          "estimated": "2026-03-04T00:05:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Noibai International",
+          "timezone": "Asia/Ho_Chi_Minh",
+          "iata": "HAN",
+          "icao": "VVNB",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T03:05:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "airline": {
+          "name": "YTO Cargo Airlines",
+          "iata": "YG",
+          "icao": "HYT"
+        },
+        "flight": {
+          "number": "9185",
+          "iata": "YG9185",
+          "icao": "HYT9185",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Wuxi",
+          "timezone": "Asia/Shanghai",
+          "iata": "WUX",
+          "icao": "ZSWX",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:05:00+00:00",
+          "estimated": "2026-03-04T00:05:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Beijing Capital International",
+          "timezone": "Asia/Shanghai",
+          "iata": "PEK",
+          "icao": "ZBAA",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T02:10:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Beijing",
+          "country": "China"
+        },
+        "airline": {
+          "name": "SF Airlines",
+          "iata": "O3",
+          "icao": "CSS"
+        },
+        "flight": {
+          "number": "7126",
+          "iata": "O37126",
+          "icao": "CSS7126",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Fua'amotu International",
+          "timezone": "Pacific/Tongatapu",
+          "iata": "TBU",
+          "icao": "NFTF",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T05:00:00+00:00",
+          "estimated": "2026-03-04T05:00:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Nadi International",
+          "timezone": "Pacific/Fiji",
+          "iata": "NAN",
+          "icao": "NFFN",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T06:20:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Nadi",
+          "country": "Fiji"
+        },
+        "airline": {
+          "name": "Fiji Airways",
+          "iata": "FJ",
+          "icao": "FJI"
+        },
+        "flight": {
+          "number": "212",
+          "iata": "FJ212",
+          "icao": "FJI212",
+          "codeshared": null
+        },
+        "aircraft": {
+          "registration": null,
+          "iata": null,
+          "icao": null,
+          "icao24": "C880B3"
+        },
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Jinjiang",
+          "timezone": "Asia/Shanghai",
+          "iata": "JJN",
+          "icao": "ZSQZ",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:05:00+00:00",
+          "estimated": "2026-03-04T00:05:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Hangzhou",
+          "timezone": "Asia/Shanghai",
+          "iata": "HGH",
+          "icao": "ZSHC",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T01:30:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "airline": {
+          "name": "SF Airlines",
+          "iata": "O3",
+          "icao": "CSS"
+        },
+        "flight": {
+          "number": "7067",
+          "iata": "O37067",
+          "icao": "CSS7067",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Launceston",
+          "timezone": "Australia/Hobart",
+          "iata": "LST",
+          "icao": "YMLT",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T02:10:00+00:00",
+          "estimated": "2026-03-04T02:10:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Melbourne - Tullamarine Airport",
+          "timezone": "Australia/Melbourne",
+          "iata": "MEL",
+          "icao": "YMML",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T03:00:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Melbourne",
+          "country": "Australia"
+        },
+        "airline": {
+          "name": "Toll Aviation",
+          "iata": null,
+          "icao": "TFX"
+        },
+        "flight": {
+          "number": "94",
+          "iata": null,
+          "icao": "TFX94",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Launceston",
+          "timezone": "Australia/Hobart",
+          "iata": "LST",
+          "icao": "YMLT",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T02:10:00+00:00",
+          "estimated": "2026-03-04T02:10:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Melbourne - Tullamarine Airport",
+          "timezone": "Australia/Melbourne",
+          "iata": "MEL",
+          "icao": "YMML",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T03:00:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Melbourne",
+          "country": "Australia"
+        },
+        "airline": {
+          "name": "Toll Aviation",
+          "iata": null,
+          "icao": "TFX"
+        },
+        "flight": {
+          "number": "93",
+          "iata": null,
+          "icao": "TFX93",
+          "codeshared": null
+        },
+        "aircraft": {
+          "registration": null,
+          "iata": null,
+          "icao": null,
+          "icao24": "C82AFF"
+        },
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Changsha",
+          "timezone": "Asia/Shanghai",
+          "iata": "CSX",
+          "icao": "ZGHA",
+          "terminal": "2",
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:05:00+00:00",
+          "estimated": "2026-03-04T00:05:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Singapore Changi",
+          "timezone": "Asia/Singapore",
+          "iata": "SIN",
+          "icao": "WSSS",
+          "terminal": "1",
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T04:40:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Singapore",
+          "country": "Singapore"
+        },
+        "airline": {
+          "name": "Scoot",
+          "iata": "TR",
+          "icao": "TGW"
+        },
+        "flight": {
+          "number": "125",
+          "iata": "TR125",
+          "icao": "TGW125",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Changsha",
+          "timezone": "Asia/Shanghai",
+          "iata": "CSX",
+          "icao": "ZGHA",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:05:00+00:00",
+          "estimated": "2026-03-04T00:05:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": null,
+          "timezone": null,
+          "iata": "EHU",
+          "icao": "ZHEC",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T01:20:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "airline": {
+          "name": "SF Airlines",
+          "iata": "O3",
+          "icao": "CSS"
+        },
+        "flight": {
+          "number": "6909",
+          "iata": "O36909",
+          "icao": "CSS6909",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Shenzhen",
+          "timezone": "Asia/Shanghai",
+          "iata": "SZX",
+          "icao": "ZGSZ",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:05:00+00:00",
+          "estimated": "2026-03-04T00:05:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Shenzhen",
+          "country": "China"
+        },
+        "arrival": {
+          "airport": "Beijing Capital International",
+          "timezone": "Asia/Shanghai",
+          "iata": "PEK",
+          "icao": "ZBAA",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T02:55:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Beijing",
+          "country": "China"
+        },
+        "airline": {
+          "name": "SF Airlines",
+          "iata": "O3",
+          "icao": "CSS"
+        },
+        "flight": {
+          "number": "6811",
+          "iata": "O36811",
+          "icao": "CSS6811",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Zhongshan Ferry Port",
+          "timezone": "Asia/Shanghai",
+          "iata": "NNG",
+          "icao": "ZGNN",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:05:00+00:00",
+          "estimated": "2026-03-04T00:05:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Chhatrapati Shivaji International (Sahar International)",
+          "timezone": "Asia/Kolkata",
+          "iata": "BOM",
+          "icao": "VABB",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T02:35:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Mumbai",
+          "country": "India"
+        },
+        "airline": {
+          "name": "SF Airlines",
+          "iata": "O3",
+          "icao": "CSS"
+        },
+        "flight": {
+          "number": "303",
+          "iata": "O3303",
+          "icao": "CSS303",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Weifang",
+          "timezone": "Asia/Shanghai",
+          "iata": "WEF",
+          "icao": "ZSWF",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:05:00+00:00",
+          "estimated": "2026-03-04T00:05:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Shenzhen",
+          "timezone": "Asia/Shanghai",
+          "iata": "SZX",
+          "icao": "ZGSZ",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T02:50:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Shenzhen",
+          "country": "China"
+        },
+        "airline": {
+          "name": "Central Airlines",
+          "iata": "I9",
+          "icao": "HLF"
+        },
+        "flight": {
+          "number": "8846",
+          "iata": "I98846",
+          "icao": "HLF8846",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Shanghai Pudong International",
+          "timezone": "Asia/Shanghai",
+          "iata": "PVG",
+          "icao": "ZSPD",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:05:00+00:00",
+          "estimated": "2026-03-04T00:05:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Shenzhen",
+          "timezone": "Asia/Shanghai",
+          "iata": "SZX",
+          "icao": "ZGSZ",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T02:25:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Shenzhen",
+          "country": "China"
+        },
+        "airline": {
+          "name": "SF Airlines",
+          "iata": "O3",
+          "icao": "CSS"
+        },
+        "flight": {
+          "number": "7203",
+          "iata": "O37203",
+          "icao": "CSS7203",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Shanghai Pudong International",
+          "timezone": "Asia/Shanghai",
+          "iata": "PVG",
+          "icao": "ZSPD",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:05:00+00:00",
+          "estimated": "2026-03-04T00:05:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Beijing Capital International",
+          "timezone": "Asia/Shanghai",
+          "iata": "PEK",
+          "icao": "ZBAA",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T02:15:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Beijing",
+          "country": "China"
+        },
+        "airline": {
+          "name": "SF Airlines",
+          "iata": "O3",
+          "icao": "CSS"
+        },
+        "flight": {
+          "number": "7201",
+          "iata": "O37201",
+          "icao": "CSS7201",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Shanghai Pudong International",
+          "timezone": "Asia/Shanghai",
+          "iata": "PVG",
+          "icao": "ZSPD",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:05:00+00:00",
+          "estimated": "2026-03-04T00:05:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Los Angeles International",
+          "timezone": "America/Los_Angeles",
+          "iata": "LAX",
+          "icao": "KLAX",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-03T19:30:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Los Angeles",
+          "country": "USA"
+        },
+        "airline": {
+          "name": "China Southern Airlines",
+          "iata": "CZ",
+          "icao": "CSN"
+        },
+        "flight": {
+          "number": "2509",
+          "iata": "CZ2509",
+          "icao": "CSN2509",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Shanghai Pudong International",
+          "timezone": "Asia/Shanghai",
+          "iata": "PVG",
+          "icao": "ZSPD",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:05:00+00:00",
+          "estimated": "2026-03-04T00:05:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Schiphol",
+          "timezone": "Europe/Amsterdam",
+          "iata": "AMS",
+          "icao": "EHAM",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T05:05:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Amsterdam",
+          "country": "Netherlands"
+        },
+        "airline": {
+          "name": "Air China LTD",
+          "iata": "CA",
+          "icao": "CCA"
+        },
+        "flight": {
+          "number": "1039",
+          "iata": "CA1039",
+          "icao": "CCA1039",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Lishe International Airport",
+          "timezone": "Asia/Shanghai",
+          "iata": "NGB",
+          "icao": "ZSNB",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:05:00+00:00",
+          "estimated": "2026-03-04T00:05:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Zhengzhou",
+          "timezone": "Asia/Shanghai",
+          "iata": "CGO",
+          "icao": "ZHCC",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T02:05:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "airline": {
+          "name": "Gridiron Air",
+          "iata": "GI",
+          "icao": "RZN"
+        },
+        "flight": {
+          "number": "4036",
+          "iata": "GI4036",
+          "icao": "RZN4036",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Chongqing Jiangbei International",
+          "timezone": "Asia/Shanghai",
+          "iata": "CKG",
+          "icao": "ZUCK",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:05:00+00:00",
+          "estimated": "2026-03-04T00:05:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": null,
+          "timezone": null,
+          "iata": "EHU",
+          "icao": "ZHEC",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T01:15:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "airline": {
+          "name": "SF Airlines",
+          "iata": "O3",
+          "icao": "CSS"
+        },
+        "flight": {
+          "number": "7441",
+          "iata": "O37441",
+          "icao": "CSS7441",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Yakutsk",
+          "timezone": "Asia/Yakutsk",
+          "iata": "YKS",
+          "icao": "UEEE",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:50:00+00:00",
+          "estimated": "2026-03-04T00:50:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Vladivostok",
+          "timezone": "Asia/Vladivostok",
+          "iata": "VVO",
+          "icao": "UHWW",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T05:10:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "airline": {
+          "name": "S7 Airlines",
+          "iata": "S7",
+          "icao": "SBI"
+        },
+        "flight": {
+          "number": "6208",
+          "iata": "S76208",
+          "icao": "SBI6208",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Zhengzhou",
+          "timezone": "Asia/Shanghai",
+          "iata": "CGO",
+          "icao": "ZHCC",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:05:00+00:00",
+          "estimated": "2026-03-04T00:05:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Shenzhen",
+          "timezone": "Asia/Shanghai",
+          "iata": "SZX",
+          "icao": "ZGSZ",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T02:20:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Shenzhen",
+          "country": "China"
+        },
+        "airline": {
+          "name": "SF Airlines",
+          "iata": "O3",
+          "icao": "CSS"
+        },
+        "flight": {
+          "number": "6966",
+          "iata": "O36966",
+          "icao": "CSS6966",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Irkutsk",
+          "timezone": "Asia/Irkutsk",
+          "iata": "IKT",
+          "icao": "UIII",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:05:00+00:00",
+          "estimated": "2026-03-04T00:05:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "New Ulaanbaator International Airport",
+          "timezone": null,
+          "iata": "UBN",
+          "icao": "ZMCK",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T01:00:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "airline": {
+          "name": "IrAero",
+          "iata": "IO",
+          "icao": "IAE"
+        },
+        "flight": {
+          "number": "230",
+          "iata": "IO230",
+          "icao": "IAE230",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Seoul (Incheon)",
+          "timezone": "Asia/Seoul",
+          "iata": "ICN",
+          "icao": "RKSI",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T01:00:00+00:00",
+          "estimated": "2026-03-04T01:00:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        "arrival": {
+          "airport": "Penang International",
+          "timezone": "Asia/Kuala_Lumpur",
+          "iata": "PEN",
+          "icao": "WMKP",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T06:35:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "airline": {
+          "name": "Korean Air",
+          "iata": "KE",
+          "icao": "KAL"
+        },
+        "flight": {
+          "number": "341",
+          "iata": "KE341",
+          "icao": "KAL341",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Seoul (Incheon)",
+          "timezone": "Asia/Seoul",
+          "iata": "ICN",
+          "icao": "RKSI",
+          "terminal": "1",
+          "gate": "F22",
+          "delay": null,
+          "scheduled": "2026-03-04T00:30:00+00:00",
+          "estimated": "2026-03-04T00:30:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        "arrival": {
+          "airport": "Shanghai Pudong International",
+          "timezone": "Asia/Shanghai",
+          "iata": "PVG",
+          "icao": "ZSPD",
+          "terminal": "2",
+          "gate": null,
+          "baggage": "31",
+          "scheduled": "2026-03-04T01:40:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "airline": {
+          "name": "EASTAR JET",
+          "iata": "ZE",
+          "icao": "ESR"
+        },
+        "flight": {
+          "number": "871",
+          "iata": "ZE871",
+          "icao": "ESR871",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Seoul (Incheon)",
+          "timezone": "Asia/Seoul",
+          "iata": "ICN",
+          "icao": "RKSI",
+          "terminal": "1",
+          "gate": "M01",
+          "delay": null,
+          "scheduled": "2026-03-04T00:30:00+00:00",
+          "estimated": "2026-03-04T00:30:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        "arrival": {
+          "airport": "Taiwan Taoyuan International (Chiang Kai Shek International)",
+          "timezone": "Asia/Taipei",
+          "iata": "TPE",
+          "icao": "RCTP",
+          "terminal": "1",
+          "gate": null,
+          "baggage": "4",
+          "scheduled": "2026-03-04T02:15:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "airline": {
+          "name": "Tigerair Taiwan",
+          "iata": "IT",
+          "icao": "TTW"
+        },
+        "flight": {
+          "number": "603",
+          "iata": "IT603",
+          "icao": "TTW603",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Seoul (Incheon)",
+          "timezone": "Asia/Seoul",
+          "iata": "ICN",
+          "icao": "RKSI",
+          "terminal": "1",
+          "gate": "31",
+          "delay": null,
+          "scheduled": "2026-03-04T00:20:00+00:00",
+          "estimated": "2026-03-04T00:20:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        "arrival": {
+          "airport": "Doha International",
+          "timezone": "Asia/Qatar",
+          "iata": "DOH",
+          "icao": "OTHH",
+          "terminal": null,
+          "gate": null,
+          "baggage": "4",
+          "scheduled": "2026-03-04T04:50:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Doha",
+          "country": "Qatar"
+        },
+        "airline": {
+          "name": "Qatar Airways",
+          "iata": "QR",
+          "icao": "QTR"
+        },
+        "flight": {
+          "number": "859",
+          "iata": "QR859",
+          "icao": "QTR859",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Seoul (Incheon)",
+          "timezone": "Asia/Seoul",
+          "iata": "ICN",
+          "icao": "RKSI",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:20:00+00:00",
+          "estimated": "2026-03-04T00:20:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        "arrival": {
+          "airport": "Noibai International",
+          "timezone": "Asia/Ho_Chi_Minh",
+          "iata": "HAN",
+          "icao": "VVNB",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T03:35:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "airline": {
+          "name": "Air Incheon",
+          "iata": "KJ",
+          "icao": "AIH"
+        },
+        "flight": {
+          "number": "5134",
+          "iata": "KJ5134",
+          "icao": "AIH5134",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Seoul (Incheon)",
+          "timezone": "Asia/Seoul",
+          "iata": "ICN",
+          "icao": "RKSI",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:15:00+00:00",
+          "estimated": "2026-03-04T00:15:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        "arrival": {
+          "airport": "Chongqing Jiangbei International",
+          "timezone": "Asia/Shanghai",
+          "iata": "CKG",
+          "icao": "ZUCK",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T03:25:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "airline": {
+          "name": "Air Incheon",
+          "iata": "KJ",
+          "icao": "AIH"
+        },
+        "flight": {
+          "number": "2616",
+          "iata": "KJ2616",
+          "icao": "AIH2616",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Seoul (Incheon)",
+          "timezone": "Asia/Seoul",
+          "iata": "ICN",
+          "icao": "RKSI",
+          "terminal": "1",
+          "gate": "8",
+          "delay": null,
+          "scheduled": "2026-03-04T00:10:00+00:00",
+          "estimated": "2026-03-04T00:10:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        "arrival": {
+          "airport": "Istanbul Airport",
+          "timezone": "Europe/Istanbul",
+          "iata": "IST",
+          "icao": "LTFM",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T05:55:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "airline": {
+          "name": "Turkish Airlines",
+          "iata": "TK",
+          "icao": "THY"
+        },
+        "flight": {
+          "number": "91",
+          "iata": "TK91",
+          "icao": "THY91",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Sydney Kingsford Smith Airport",
+          "timezone": "Australia/Sydney",
+          "iata": "SYD",
+          "icao": "YSSY",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:25:00+00:00",
+          "estimated": "2026-03-04T00:25:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Sydney",
+          "country": "Australia"
+        },
+        "arrival": {
+          "airport": "Melbourne - Tullamarine Airport",
+          "timezone": "Australia/Melbourne",
+          "iata": "MEL",
+          "icao": "YMML",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T01:38:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Melbourne",
+          "country": "Australia"
+        },
+        "airline": {
+          "name": "National Jet Express",
+          "iata": "WO",
+          "icao": "JTE"
+        },
+        "flight": {
+          "number": "7445",
+          "iata": "WO7445",
+          "icao": "JTE7445",
+          "codeshared": null
+        },
+        "aircraft": {
+          "registration": null,
+          "iata": null,
+          "icao": null,
+          "icao24": "7C4319"
+        },
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Brisbane International",
+          "timezone": "Australia/Brisbane",
+          "iata": "BNE",
+          "icao": "YBBN",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T01:05:00+00:00",
+          "estimated": "2026-03-04T01:05:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Adelaide International Airport",
+          "timezone": "Australia/Adelaide",
+          "iata": "ADL",
+          "icao": "YPAD",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T04:35:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "airline": {
+          "name": "Qantas",
+          "iata": "QF",
+          "icao": "QFA"
+        },
+        "flight": {
+          "number": "7413",
+          "iata": "QF7413",
+          "icao": "QFA7413",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Brisbane International",
+          "timezone": "Australia/Brisbane",
+          "iata": "BNE",
+          "icao": "YBBN",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:55:00+00:00",
+          "estimated": "2026-03-04T00:55:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Sydney Kingsford Smith Airport",
+          "timezone": "Australia/Sydney",
+          "iata": "SYD",
+          "icao": "YSSY",
+          "terminal": "2",
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T03:09:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Sydney",
+          "country": "Australia"
+        },
+        "airline": {
+          "name": "National Jet Express",
+          "iata": "WO",
+          "icao": "JTE"
+        },
+        "flight": {
+          "number": "7404",
+          "iata": "WO7404",
+          "icao": "JTE7404",
+          "codeshared": null
+        },
+        "aircraft": {
+          "registration": null,
+          "iata": null,
+          "icao": null,
+          "icao24": "7C432D"
+        },
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Brisbane International",
+          "timezone": "Australia/Brisbane",
+          "iata": "BNE",
+          "icao": "YBBN",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:55:00+00:00",
+          "estimated": "2026-03-04T00:55:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Sydney Kingsford Smith Airport",
+          "timezone": "Australia/Sydney",
+          "iata": "SYD",
+          "icao": "YSSY",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T03:25:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Sydney",
+          "country": "Australia"
+        },
+        "airline": {
+          "name": "Qantas",
+          "iata": "QF",
+          "icao": "QFA"
+        },
+        "flight": {
+          "number": "7404",
+          "iata": "QF7404",
+          "icao": "QFA7404",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Brisbane International",
+          "timezone": "Australia/Brisbane",
+          "iata": "BNE",
+          "icao": "YBBN",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:55:00+00:00",
+          "estimated": "2026-03-04T00:55:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Melbourne - Tullamarine Airport",
+          "timezone": "Australia/Melbourne",
+          "iata": "MEL",
+          "icao": "YMML",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T04:15:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Melbourne",
+          "country": "Australia"
+        },
+        "airline": {
+          "name": "Qantas",
+          "iata": "QF",
+          "icao": "QFA"
+        },
+        "flight": {
+          "number": "7305",
+          "iata": "QF7305",
+          "icao": "QFA7305",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Brisbane International",
+          "timezone": "Australia/Brisbane",
+          "iata": "BNE",
+          "icao": "YBBN",
+          "terminal": "I",
+          "gate": "80",
+          "delay": null,
+          "scheduled": "2026-03-04T00:30:00+00:00",
+          "estimated": "2026-03-04T00:30:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Hong Kong International",
+          "timezone": "Asia/Hong_Kong",
+          "iata": "HKG",
+          "icao": "VHHH",
+          "terminal": "1",
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T07:05:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Hong Kong",
+          "country": "China"
+        },
+        "airline": {
+          "name": "Cathay Pacific",
+          "iata": "CX",
+          "icao": "CPA"
+        },
+        "flight": {
+          "number": "156",
+          "iata": "CX156",
+          "icao": "CPA156",
+          "codeshared": null
+        },
+        "aircraft": {
+          "registration": null,
+          "iata": null,
+          "icao": null,
+          "icao24": "789201"
+        },
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Brisbane International",
+          "timezone": "Australia/Brisbane",
+          "iata": "BNE",
+          "icao": "YBBN",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:10:00+00:00",
+          "estimated": "2026-03-04T00:10:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Melbourne - Tullamarine Airport",
+          "timezone": "Australia/Melbourne",
+          "iata": "MEL",
+          "icao": "YMML",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T03:22:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Melbourne",
+          "country": "Australia"
+        },
+        "airline": {
+          "name": "Toll Aviation",
+          "iata": null,
+          "icao": "TFX"
+        },
+        "flight": {
+          "number": "42",
+          "iata": null,
+          "icao": "TFX42",
+          "codeshared": null
+        },
+        "aircraft": {
+          "registration": null,
+          "iata": null,
+          "icao": null,
+          "icao24": "C82AE2"
+        },
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Guam International",
+          "timezone": "Pacific/Guam",
+          "iata": "GUM",
+          "icao": "PGUM",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T01:00:00+00:00",
+          "estimated": "2026-03-04T01:00:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Seoul (Incheon)",
+          "timezone": "Asia/Seoul",
+          "iata": "ICN",
+          "icao": "RKSI",
+          "terminal": "2",
+          "gate": "233",
+          "baggage": null,
+          "scheduled": "2026-03-04T04:50:00+00:00",
+          "delay": 10,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        "airline": {
+          "name": "Korean Air",
+          "iata": "KE",
+          "icao": "KAL"
+        },
+        "flight": {
+          "number": "418",
+          "iata": "KE418",
+          "icao": "KAL418",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Guam International",
+          "timezone": "Pacific/Guam",
+          "iata": "GUM",
+          "icao": "PGUM",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T01:00:00+00:00",
+          "estimated": "2026-03-04T01:00:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Seoul (Incheon)",
+          "timezone": "Asia/Seoul",
+          "iata": "ICN",
+          "icao": "RKSI",
+          "terminal": "2",
+          "gate": "233",
+          "baggage": null,
+          "scheduled": "2026-03-04T04:50:00+00:00",
+          "delay": 10,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        "airline": {
+          "name": "Delta Air Lines",
+          "iata": "DL",
+          "icao": "DAL"
+        },
+        "flight": {
+          "number": "7830",
+          "iata": "DL7830",
+          "icao": "DAL7830",
+          "codeshared": {
+            "airline_name": "korean air",
+            "airline_iata": "ke",
+            "airline_icao": "kal",
+            "flight_number": "418",
+            "flight_iata": "ke418",
+            "flight_icao": "kal418"
+          }
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Haneda Airport",
+          "timezone": "Asia/Tokyo",
+          "iata": "HND",
+          "icao": "RJTT",
+          "terminal": "3",
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:05:00+00:00",
+          "estimated": "2026-03-04T00:05:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Tokyo",
+          "country": "Japan"
+        },
+        "arrival": {
+          "airport": "Kuala Lumpur International Airport (klia)",
+          "timezone": "Asia/Kuala_Lumpur",
+          "iata": "KUL",
+          "icao": "WMKK",
+          "terminal": "1",
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T06:45:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Kuala Lumpur",
+          "country": "Malaysia"
+        },
+        "airline": {
+          "name": "ANA",
+          "iata": "NH",
+          "icao": "ANA"
+        },
+        "flight": {
+          "number": "885",
+          "iata": "NH885",
+          "icao": "ANA885",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Haneda Airport",
+          "timezone": "Asia/Tokyo",
+          "iata": "HND",
+          "icao": "RJTT",
+          "terminal": "2",
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:05:00+00:00",
+          "estimated": "2026-03-04T00:05:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Tokyo",
+          "country": "Japan"
+        },
+        "arrival": {
+          "airport": "Soekarno-Hatta International",
+          "timezone": "Asia/Jakarta",
+          "iata": "CGK",
+          "icao": "WIII",
+          "terminal": "3",
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T06:00:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Jakarta",
+          "country": "Indonesia"
+        },
+        "airline": {
+          "name": "ANA",
+          "iata": "NH",
+          "icao": "ANA"
+        },
+        "flight": {
+          "number": "871",
+          "iata": "NH871",
+          "icao": "ANA871",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Haneda Airport",
+          "timezone": "Asia/Tokyo",
+          "iata": "HND",
+          "icao": "RJTT",
+          "terminal": "2",
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:05:00+00:00",
+          "estimated": "2026-03-04T00:05:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Tokyo",
+          "country": "Japan"
+        },
+        "arrival": {
+          "airport": "Suvarnabhumi International",
+          "timezone": "Asia/Bangkok",
+          "iata": "BKK",
+          "icao": "VTBS",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T05:10:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Bangkok",
+          "country": "Thailand"
+        },
+        "airline": {
+          "name": "ANA",
+          "iata": "NH",
+          "icao": "ANA"
+        },
+        "flight": {
+          "number": "849",
+          "iata": "NH849",
+          "icao": "ANA849",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Haneda Airport",
+          "timezone": "Asia/Tokyo",
+          "iata": "HND",
+          "icao": "RJTT",
+          "terminal": "3",
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:05:00+00:00",
+          "estimated": "2026-03-04T00:05:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Tokyo",
+          "country": "Japan"
+        },
+        "arrival": {
+          "airport": "Singapore Changi",
+          "timezone": "Asia/Singapore",
+          "iata": "SIN",
+          "icao": "WSSS",
+          "terminal": "1",
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T06:35:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Singapore",
+          "country": "Singapore"
+        },
+        "airline": {
+          "name": "Japan Airlines",
+          "iata": "JL",
+          "icao": "JTL"
+        },
+        "flight": {
+          "number": "35",
+          "iata": "JL35",
+          "icao": "JTL35",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Haneda Airport",
+          "timezone": "Asia/Tokyo",
+          "iata": "HND",
+          "icao": "RJTT",
+          "terminal": "3",
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:05:00+00:00",
+          "estimated": "2026-03-04T00:05:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Tokyo",
+          "country": "Japan"
+        },
+        "arrival": {
+          "airport": "Dubai",
+          "timezone": "Asia/Dubai",
+          "iata": "DXB",
+          "icao": "OMDB",
+          "terminal": "3",
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T06:55:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Dubai",
+          "country": "UAE"
+        },
+        "airline": {
+          "name": "Emirates",
+          "iata": "EK",
+          "icao": "UAE"
+        },
+        "flight": {
+          "number": "313",
+          "iata": "EK313",
+          "icao": "UAE313",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Darwin",
+          "timezone": "Australia/Darwin",
+          "iata": "DRW",
+          "icao": "YPDN",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:10:00+00:00",
+          "estimated": "2026-03-04T00:10:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Sydney Kingsford Smith Airport",
+          "timezone": "Australia/Sydney",
+          "iata": "SYD",
+          "icao": "YSSY",
+          "terminal": "2",
+          "gate": "A57",
+          "baggage": "D4",
+          "scheduled": "2026-03-04T06:10:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Sydney",
+          "country": "Australia"
+        },
+        "airline": {
+          "name": "Jetstar",
+          "iata": "JQ",
+          "icao": "JST"
+        },
+        "flight": {
+          "number": "671",
+          "iata": "JQ671",
+          "icao": "JST671",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Darwin",
+          "timezone": "Australia/Darwin",
+          "iata": "DRW",
+          "icao": "YPDN",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:10:00+00:00",
+          "estimated": "2026-03-04T00:10:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Sydney Kingsford Smith Airport",
+          "timezone": "Australia/Sydney",
+          "iata": "SYD",
+          "icao": "YSSY",
+          "terminal": "2",
+          "gate": "A57",
+          "baggage": "D4",
+          "scheduled": "2026-03-04T06:10:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Sydney",
+          "country": "Australia"
+        },
+        "airline": {
+          "name": "Qantas",
+          "iata": "QF",
+          "icao": "QFA"
+        },
+        "flight": {
+          "number": "5671",
+          "iata": "QF5671",
+          "icao": "QFA5671",
+          "codeshared": {
+            "airline_name": "jetstar",
+            "airline_iata": "jq",
+            "airline_icao": "jst",
+            "flight_number": "671",
+            "flight_iata": "jq671",
+            "flight_icao": "jst671"
+          }
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Darwin",
+          "timezone": "Australia/Darwin",
+          "iata": "DRW",
+          "icao": "YPDN",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:10:00+00:00",
+          "estimated": "2026-03-04T00:10:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Sydney Kingsford Smith Airport",
+          "timezone": "Australia/Sydney",
+          "iata": "SYD",
+          "icao": "YSSY",
+          "terminal": "2",
+          "gate": "A57",
+          "baggage": "D4",
+          "scheduled": "2026-03-04T06:10:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Sydney",
+          "country": "Australia"
+        },
+        "airline": {
+          "name": "LATAM Airlines",
+          "iata": "LA",
+          "icao": "LAN"
+        },
+        "flight": {
+          "number": "5713",
+          "iata": "LA5713",
+          "icao": "LAN5713",
+          "codeshared": {
+            "airline_name": "jetstar",
+            "airline_iata": "jq",
+            "airline_icao": "jst",
+            "flight_number": "671",
+            "flight_iata": "jq671",
+            "flight_icao": "jst671"
+          }
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Darwin",
+          "timezone": "Australia/Darwin",
+          "iata": "DRW",
+          "icao": "YPDN",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:10:00+00:00",
+          "estimated": "2026-03-04T00:10:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Sydney Kingsford Smith Airport",
+          "timezone": "Australia/Sydney",
+          "iata": "SYD",
+          "icao": "YSSY",
+          "terminal": "2",
+          "gate": "A57",
+          "baggage": "D4",
+          "scheduled": "2026-03-04T06:10:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Sydney",
+          "country": "Australia"
+        },
+        "airline": {
+          "name": "IndiGo",
+          "iata": "6E",
+          "icao": "IGO"
+        },
+        "flight": {
+          "number": "4417",
+          "iata": "6E4417",
+          "icao": "IGO4417",
+          "codeshared": {
+            "airline_name": "jetstar",
+            "airline_iata": "jq",
+            "airline_icao": "jst",
+            "flight_number": "671",
+            "flight_iata": "jq671",
+            "flight_icao": "jst671"
+          }
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Melbourne - Tullamarine Airport",
+          "timezone": "Australia/Melbourne",
+          "iata": "MEL",
+          "icao": "YMML",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T02:00:00+00:00",
+          "estimated": "2026-03-04T02:00:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Melbourne",
+          "country": "Australia"
+        },
+        "arrival": {
+          "airport": "Brisbane International",
+          "timezone": "Australia/Brisbane",
+          "iata": "BNE",
+          "icao": "YBBN",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T02:57:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "airline": {
+          "name": "Toll Aviation",
+          "iata": null,
+          "icao": "TFX"
+        },
+        "flight": {
+          "number": "23",
+          "iata": null,
+          "icao": "TFX23",
+          "codeshared": null
+        },
+        "aircraft": {
+          "registration": null,
+          "iata": null,
+          "icao": null,
+          "icao24": "C82AE4"
+        },
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Melbourne - Tullamarine Airport",
+          "timezone": "Australia/Melbourne",
+          "iata": "MEL",
+          "icao": "YMML",
+          "terminal": "2",
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T01:30:00+00:00",
+          "estimated": "2026-03-04T01:30:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Melbourne",
+          "country": "Australia"
+        },
+        "arrival": {
+          "airport": "Tan Son Nhat International",
+          "timezone": "Asia/Ho_Chi_Minh",
+          "iata": "SGN",
+          "icao": "VVTS",
+          "terminal": "2",
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T05:55:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "airline": {
+          "name": "VietJet Air",
+          "iata": "VJ",
+          "icao": "VJC"
+        },
+        "flight": {
+          "number": "82",
+          "iata": "VJ82",
+          "icao": "VJC82",
+          "codeshared": null
+        },
+        "aircraft": {
+          "registration": null,
+          "iata": null,
+          "icao": null,
+          "icao24": "8881DB"
+        },
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Melbourne - Tullamarine Airport",
+          "timezone": "Australia/Melbourne",
+          "iata": "MEL",
+          "icao": "YMML",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T01:30:00+00:00",
+          "estimated": "2026-03-04T01:30:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Melbourne",
+          "country": "Australia"
+        },
+        "arrival": {
+          "airport": "Perth International",
+          "timezone": "Australia/Perth",
+          "iata": "PER",
+          "icao": "YPPH",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T02:45:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "airline": {
+          "name": "Qantas",
+          "iata": "QF",
+          "icao": "QFA"
+        },
+        "flight": {
+          "number": "7359",
+          "iata": "QF7359",
+          "icao": "QFA7359",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Melbourne - Tullamarine Airport",
+          "timezone": "Australia/Melbourne",
+          "iata": "MEL",
+          "icao": "YMML",
+          "terminal": "2",
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T01:25:00+00:00",
+          "estimated": "2026-03-04T01:25:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Melbourne",
+          "country": "Australia"
+        },
+        "arrival": {
+          "airport": "Ninoy Aquino International",
+          "timezone": "Asia/Manila",
+          "iata": "MNL",
+          "icao": "RPLL",
+          "terminal": "3",
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T06:40:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "airline": {
+          "name": "Cebu Pacific Air",
+          "iata": "5J",
+          "icao": "CEB"
+        },
+        "flight": {
+          "number": "50",
+          "iata": "5J50",
+          "icao": "CEB50",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Tontouta",
+          "timezone": "Pacific/Noumea",
+          "iata": "NOU",
+          "icao": "NWWW",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T01:30:00+00:00",
+          "estimated": "2026-03-04T01:30:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Suvarnabhumi International",
+          "timezone": "Asia/Bangkok",
+          "iata": "BKK",
+          "icao": "VTBS",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T07:40:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Bangkok",
+          "country": "Thailand"
+        },
+        "airline": {
+          "name": "Aircalin",
+          "iata": "SB",
+          "icao": "ACI"
+        },
+        "flight": {
+          "number": "500",
+          "iata": "SB500",
+          "icao": "ACI500",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Sydney Kingsford Smith Airport",
+          "timezone": "Australia/Sydney",
+          "iata": "SYD",
+          "icao": "YSSY",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:45:00+00:00",
+          "estimated": "2026-03-04T00:45:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Sydney",
+          "country": "Australia"
+        },
+        "arrival": {
+          "airport": "Melbourne - Tullamarine Airport",
+          "timezone": "Australia/Melbourne",
+          "iata": "MEL",
+          "icao": "YMML",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T01:59:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Melbourne",
+          "country": "Australia"
+        },
+        "airline": {
+          "name": "National Jet Express",
+          "iata": "WO",
+          "icao": "JTE"
+        },
+        "flight": {
+          "number": "7488",
+          "iata": "WO7488",
+          "icao": "JTE7488",
+          "codeshared": null
+        },
+        "aircraft": {
+          "registration": null,
+          "iata": null,
+          "icao": null,
+          "icao24": "7C4320"
+        },
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Auckland International",
+          "timezone": "Pacific/Auckland",
+          "iata": "AKL",
+          "icao": "NZAA",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T03:20:00+00:00",
+          "estimated": "2026-03-04T03:20:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Auckland",
+          "country": "New Zealand"
+        },
+        "arrival": {
+          "airport": "Melbourne - Tullamarine Airport",
+          "timezone": "Australia/Melbourne",
+          "iata": "MEL",
+          "icao": "YMML",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T05:14:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Melbourne",
+          "country": "Australia"
+        },
+        "airline": {
+          "name": "Tasman Cargo Airlines",
+          "iata": "HJ",
+          "icao": "TMN"
+        },
+        "flight": {
+          "number": "17",
+          "iata": "HJ17",
+          "icao": "TMN17",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Seoul (Incheon)",
+          "timezone": "Asia/Seoul",
+          "iata": "ICN",
+          "icao": "RKSI",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:05:00+00:00",
+          "estimated": "2026-03-04T00:05:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Seoul",
+          "country": "South Korea"
+        },
+        "arrival": {
+          "airport": "Guangzhou Baiyun International",
+          "timezone": "Asia/Shanghai",
+          "iata": "CAN",
+          "icao": "ZGGG",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T02:45:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "airline": {
+          "name": "Korean Air",
+          "iata": "KE",
+          "icao": "KAL"
+        },
+        "flight": {
+          "number": "319",
+          "iata": "KE319",
+          "icao": "KAL319",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Auckland International",
+          "timezone": "Pacific/Auckland",
+          "iata": "AKL",
+          "icao": "NZAA",
+          "terminal": "I",
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T01:40:00+00:00",
+          "estimated": "2026-03-04T01:40:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Auckland",
+          "country": "New Zealand"
+        },
+        "arrival": {
+          "airport": "Kuala Lumpur International Airport (klia)",
+          "timezone": "Asia/Kuala_Lumpur",
+          "iata": "KUL",
+          "icao": "WMKK",
+          "terminal": "1",
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T07:50:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Kuala Lumpur",
+          "country": "Malaysia"
+        },
+        "airline": {
+          "name": "Oman Air",
+          "iata": "WY",
+          "icao": "OMA"
+        },
+        "flight": {
+          "number": "5585",
+          "iata": "WY5585",
+          "icao": "OMA5585",
+          "codeshared": {
+            "airline_name": "malaysia airlines",
+            "airline_iata": "mh",
+            "airline_icao": "mas",
+            "flight_number": "132",
+            "flight_iata": "mh132",
+            "flight_icao": "mas132"
+          }
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Auckland International",
+          "timezone": "Pacific/Auckland",
+          "iata": "AKL",
+          "icao": "NZAA",
+          "terminal": "I",
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T01:40:00+00:00",
+          "estimated": "2026-03-04T01:40:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Auckland",
+          "country": "New Zealand"
+        },
+        "arrival": {
+          "airport": "Kuala Lumpur International Airport (klia)",
+          "timezone": "Asia/Kuala_Lumpur",
+          "iata": "KUL",
+          "icao": "WMKK",
+          "terminal": "1",
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T07:50:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Kuala Lumpur",
+          "country": "Malaysia"
+        },
+        "airline": {
+          "name": "SriLankan Airlines",
+          "iata": "UL",
+          "icao": "ALK"
+        },
+        "flight": {
+          "number": "2120",
+          "iata": "UL2120",
+          "icao": "ALK2120",
+          "codeshared": {
+            "airline_name": "malaysia airlines",
+            "airline_iata": "mh",
+            "airline_icao": "mas",
+            "flight_number": "132",
+            "flight_iata": "mh132",
+            "flight_icao": "mas132"
+          }
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Auckland International",
+          "timezone": "Pacific/Auckland",
+          "iata": "AKL",
+          "icao": "NZAA",
+          "terminal": "I",
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T01:40:00+00:00",
+          "estimated": "2026-03-04T01:40:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Auckland",
+          "country": "New Zealand"
+        },
+        "arrival": {
+          "airport": "Kuala Lumpur International Airport (klia)",
+          "timezone": "Asia/Kuala_Lumpur",
+          "iata": "KUL",
+          "icao": "WMKK",
+          "terminal": "1",
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T07:50:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Kuala Lumpur",
+          "country": "Malaysia"
+        },
+        "airline": {
+          "name": "Turkish Airlines",
+          "iata": "TK",
+          "icao": "THY"
+        },
+        "flight": {
+          "number": "4802",
+          "iata": "TK4802",
+          "icao": "THY4802",
+          "codeshared": {
+            "airline_name": "malaysia airlines",
+            "airline_iata": "mh",
+            "airline_icao": "mas",
+            "flight_number": "132",
+            "flight_iata": "mh132",
+            "flight_icao": "mas132"
+          }
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Auckland International",
+          "timezone": "Pacific/Auckland",
+          "iata": "AKL",
+          "icao": "NZAA",
+          "terminal": "I",
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T01:40:00+00:00",
+          "estimated": "2026-03-04T01:40:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Auckland",
+          "country": "New Zealand"
+        },
+        "arrival": {
+          "airport": "Kuala Lumpur International Airport (klia)",
+          "timezone": "Asia/Kuala_Lumpur",
+          "iata": "KUL",
+          "icao": "WMKK",
+          "terminal": "1",
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T07:50:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Kuala Lumpur",
+          "country": "Malaysia"
+        },
+        "airline": {
+          "name": "Thai Airways International",
+          "iata": "TG",
+          "icao": "THA"
+        },
+        "flight": {
+          "number": "5002",
+          "iata": "TG5002",
+          "icao": "THA5002",
+          "codeshared": {
+            "airline_name": "malaysia airlines",
+            "airline_iata": "mh",
+            "airline_icao": "mas",
+            "flight_number": "132",
+            "flight_iata": "mh132",
+            "flight_icao": "mas132"
+          }
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Auckland International",
+          "timezone": "Pacific/Auckland",
+          "iata": "AKL",
+          "icao": "NZAA",
+          "terminal": "I",
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T01:40:00+00:00",
+          "estimated": "2026-03-04T01:40:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Auckland",
+          "country": "New Zealand"
+        },
+        "arrival": {
+          "airport": "Kuala Lumpur International Airport (klia)",
+          "timezone": "Asia/Kuala_Lumpur",
+          "iata": "KUL",
+          "icao": "WMKK",
+          "terminal": "1",
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T07:50:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Kuala Lumpur",
+          "country": "Malaysia"
+        },
+        "airline": {
+          "name": "Qatar Airways",
+          "iata": "QR",
+          "icao": "QTR"
+        },
+        "flight": {
+          "number": "4970",
+          "iata": "QR4970",
+          "icao": "QTR4970",
+          "codeshared": {
+            "airline_name": "malaysia airlines",
+            "airline_iata": "mh",
+            "airline_icao": "mas",
+            "flight_number": "132",
+            "flight_iata": "mh132",
+            "flight_icao": "mas132"
+          }
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Auckland International",
+          "timezone": "Pacific/Auckland",
+          "iata": "AKL",
+          "icao": "NZAA",
+          "terminal": "I",
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T01:40:00+00:00",
+          "estimated": "2026-03-04T01:40:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Auckland",
+          "country": "New Zealand"
+        },
+        "arrival": {
+          "airport": "Kuala Lumpur International Airport (klia)",
+          "timezone": "Asia/Kuala_Lumpur",
+          "iata": "KUL",
+          "icao": "WMKK",
+          "terminal": "1",
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T07:50:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Kuala Lumpur",
+          "country": "Malaysia"
+        },
+        "airline": {
+          "name": "KLM",
+          "iata": "KL",
+          "icao": "KLM"
+        },
+        "flight": {
+          "number": "4096",
+          "iata": "KL4096",
+          "icao": "KLM4096",
+          "codeshared": {
+            "airline_name": "malaysia airlines",
+            "airline_iata": "mh",
+            "airline_icao": "mas",
+            "flight_number": "132",
+            "flight_iata": "mh132",
+            "flight_icao": "mas132"
+          }
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Auckland International",
+          "timezone": "Pacific/Auckland",
+          "iata": "AKL",
+          "icao": "NZAA",
+          "terminal": "I",
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T01:40:00+00:00",
+          "estimated": "2026-03-04T01:40:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Auckland",
+          "country": "New Zealand"
+        },
+        "arrival": {
+          "airport": "Kuala Lumpur International Airport (klia)",
+          "timezone": "Asia/Kuala_Lumpur",
+          "iata": "KUL",
+          "icao": "WMKK",
+          "terminal": "1",
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T07:50:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Kuala Lumpur",
+          "country": "Malaysia"
+        },
+        "airline": {
+          "name": "Fly Sky Airlines",
+          "iata": "FY",
+          "icao": "FSQ"
+        },
+        "flight": {
+          "number": "7170",
+          "iata": "FY7170",
+          "icao": "FSQ7170",
+          "codeshared": {
+            "airline_name": "malaysia airlines",
+            "airline_iata": "mh",
+            "airline_icao": "mas",
+            "flight_number": "132",
+            "flight_iata": "mh132",
+            "flight_icao": "mas132"
+          }
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Auckland International",
+          "timezone": "Pacific/Auckland",
+          "iata": "AKL",
+          "icao": "NZAA",
+          "terminal": "I",
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T01:40:00+00:00",
+          "estimated": "2026-03-04T01:40:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Auckland",
+          "country": "New Zealand"
+        },
+        "arrival": {
+          "airport": "Kuala Lumpur International Airport (klia)",
+          "timezone": "Asia/Kuala_Lumpur",
+          "iata": "KUL",
+          "icao": "WMKK",
+          "terminal": "1",
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T07:50:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Kuala Lumpur",
+          "country": "Malaysia"
+        },
+        "airline": {
+          "name": "Myanmar Airways International",
+          "iata": "8M",
+          "icao": "MMA"
+        },
+        "flight": {
+          "number": "9588",
+          "iata": "8M9588",
+          "icao": "MMA9588",
+          "codeshared": {
+            "airline_name": "malaysia airlines",
+            "airline_iata": "mh",
+            "airline_icao": "mas",
+            "flight_number": "132",
+            "flight_iata": "mh132",
+            "flight_icao": "mas132"
+          }
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Auckland International",
+          "timezone": "Pacific/Auckland",
+          "iata": "AKL",
+          "icao": "NZAA",
+          "terminal": "I",
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T01:15:00+00:00",
+          "estimated": "2026-03-04T01:15:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Auckland",
+          "country": "New Zealand"
+        },
+        "arrival": {
+          "airport": "Singapore Changi",
+          "timezone": "Asia/Singapore",
+          "iata": "SIN",
+          "icao": "WSSS",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T06:40:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Singapore",
+          "country": "Singapore"
+        },
+        "airline": {
+          "name": "SAS",
+          "iata": "SK",
+          "icao": "SAS"
+        },
+        "flight": {
+          "number": "8003",
+          "iata": "SK8003",
+          "icao": "SAS8003",
+          "codeshared": {
+            "airline_name": "singapore airlines",
+            "airline_iata": "sq",
+            "airline_icao": "sia",
+            "flight_number": "282",
+            "flight_iata": "sq282",
+            "flight_icao": "sia282"
+          }
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Auckland International",
+          "timezone": "Pacific/Auckland",
+          "iata": "AKL",
+          "icao": "NZAA",
+          "terminal": "I",
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T01:15:00+00:00",
+          "estimated": "2026-03-04T01:15:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Auckland",
+          "country": "New Zealand"
+        },
+        "arrival": {
+          "airport": "Singapore Changi",
+          "timezone": "Asia/Singapore",
+          "iata": "SIN",
+          "icao": "WSSS",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T06:40:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Singapore",
+          "country": "Singapore"
+        },
+        "airline": {
+          "name": "Air New Zealand",
+          "iata": "NZ",
+          "icao": "ANZ"
+        },
+        "flight": {
+          "number": "3282",
+          "iata": "NZ3282",
+          "icao": "ANZ3282",
+          "codeshared": {
+            "airline_name": "singapore airlines",
+            "airline_iata": "sq",
+            "airline_icao": "sia",
+            "flight_number": "282",
+            "flight_iata": "sq282",
+            "flight_icao": "sia282"
+          }
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Auckland International",
+          "timezone": "Pacific/Auckland",
+          "iata": "AKL",
+          "icao": "NZAA",
+          "terminal": "I",
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T01:15:00+00:00",
+          "estimated": "2026-03-04T01:15:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Auckland",
+          "country": "New Zealand"
+        },
+        "arrival": {
+          "airport": "Singapore Changi",
+          "timezone": "Asia/Singapore",
+          "iata": "SIN",
+          "icao": "WSSS",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T06:40:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Singapore",
+          "country": "Singapore"
+        },
+        "airline": {
+          "name": "SWISS",
+          "iata": "LX",
+          "icao": "SWR"
+        },
+        "flight": {
+          "number": "9003",
+          "iata": "LX9003",
+          "icao": "SWR9003",
+          "codeshared": {
+            "airline_name": "singapore airlines",
+            "airline_iata": "sq",
+            "airline_icao": "sia",
+            "flight_number": "282",
+            "flight_iata": "sq282",
+            "flight_icao": "sia282"
+          }
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Auckland International",
+          "timezone": "Pacific/Auckland",
+          "iata": "AKL",
+          "icao": "NZAA",
+          "terminal": "I",
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T01:15:00+00:00",
+          "estimated": "2026-03-04T01:15:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Auckland",
+          "country": "New Zealand"
+        },
+        "arrival": {
+          "airport": "Singapore Changi",
+          "timezone": "Asia/Singapore",
+          "iata": "SIN",
+          "icao": "WSSS",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T06:40:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Singapore",
+          "country": "Singapore"
+        },
+        "airline": {
+          "name": "Lufthansa",
+          "iata": "LH",
+          "icao": "DLH"
+        },
+        "flight": {
+          "number": "9753",
+          "iata": "LH9753",
+          "icao": "DLH9753",
+          "codeshared": {
+            "airline_name": "singapore airlines",
+            "airline_iata": "sq",
+            "airline_icao": "sia",
+            "flight_number": "282",
+            "flight_iata": "sq282",
+            "flight_icao": "sia282"
+          }
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Brisbane International",
+          "timezone": "Australia/Brisbane",
+          "iata": "BNE",
+          "icao": "YBBN",
+          "terminal": null,
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T00:05:00+00:00",
+          "estimated": "2026-03-04T00:05:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "arrival": {
+          "airport": "Perth International",
+          "timezone": "Australia/Perth",
+          "iata": "PER",
+          "icao": "YPPH",
+          "terminal": null,
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T03:30:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": null,
+          "country": null
+        },
+        "airline": {
+          "name": "Qantas",
+          "iata": "QF",
+          "icao": "QFA"
+        },
+        "flight": {
+          "number": "7396",
+          "iata": "QF7396",
+          "icao": "QFA7396",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      },
+      {
+        "flight_date": "2026-03-04",
+        "flight_status": "scheduled",
+        "departure": {
+          "airport": "Melbourne - Tullamarine Airport",
+          "timezone": "Australia/Melbourne",
+          "iata": "MEL",
+          "icao": "YMML",
+          "terminal": "2",
+          "gate": null,
+          "delay": null,
+          "scheduled": "2026-03-04T01:00:00+00:00",
+          "estimated": "2026-03-04T01:00:00+00:00",
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Melbourne",
+          "country": "Australia"
+        },
+        "arrival": {
+          "airport": "Kuala Lumpur International Airport (klia)",
+          "timezone": "Asia/Kuala_Lumpur",
+          "iata": "KUL",
+          "icao": "WMKK",
+          "terminal": "2",
+          "gate": null,
+          "baggage": null,
+          "scheduled": "2026-03-04T06:15:00+00:00",
+          "delay": null,
+          "estimated": null,
+          "actual": null,
+          "estimated_runway": null,
+          "actual_runway": null,
+          "city": "Kuala Lumpur",
+          "country": "Malaysia"
+        },
+        "airline": {
+          "name": "AirAsia X",
+          "iata": "D7",
+          "icao": "XAX"
+        },
+        "flight": {
+          "number": "213",
+          "iata": "D7213",
+          "icao": "XAX213",
+          "codeshared": null
+        },
+        "aircraft": null,
+        "live": null
+      }
+    ]
+  }
+}
